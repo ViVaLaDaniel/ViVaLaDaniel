@@ -1,85 +1,32 @@
-<p align="center">
-  <a href="https://github.com/sponsors/ViVaLaDaniel">
-    <img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor%20on%20GitHub-1f6feb?style=for-the-badge&logo=githubsponsors&logoColor=white">
-  </a>
-</p>
+# Daniel Zamyatin
 
-<h1 align="center">Daniel Zamyatin</h1>
+**Full-stack development and AI automation**  
+Marbella / Málaga, Spain · Remote across Europe  
+Available for contracts from January 2027 · €450–500/day
 
-<p align="center"><strong>Full-stack engineer for AI products, automation, TypeScript systems, and high-signal MVPs.</strong></p>
+[Portfolio](https://daniel-zamyatin-portfolio.vercel.app/) · [Download CV](https://daniel-zamyatin-portfolio.vercel.app/Daniel_Zamyatin_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/zamyatindaniel/)
 
-<p align="center">Next.js · TypeScript · Supabase · AI Agents · MCP · Solana · Product-focused delivery</p>
+I build web applications, APIs and AI workflows for product teams. My work includes separating long-running jobs from web apps, connecting CRMs to email and messaging tools, and routing uncertain requests to staff for review.
 
-<p align="center">
-  <a href="https://github.com/ViVaLaDaniel">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/zamyatindaniel/">LinkedIn</a> ·
-  <a href="https://github.com/ViVaLaDaniel/DanielZamyatin">Portfolio</a>
-</p>
+## Selected projects
 
-## Available for
-
-- Contract work
-- Short-term product builds
-- AI and LLM integrations
-- Internal tools and automation
-- Paid OSS and bounty work
-
-## What I ship
-
-I build software that removes manual work, connects messy systems, and gets from idea to usable product fast.
-
-- **AI product features:** agent workflows, MCP servers, LLM integrations, and automation-heavy product logic
-- **TypeScript apps:** Next.js frontends, backend APIs, dashboards, admin panels, and SaaS MVPs
-- **Integrations:** CRM, blockchain, internal tooling, third-party APIs, and operational workflows
-- **Product-minded delivery:** I care about speed, UX, maintainability, and whether the thing is actually useful after launch
-
-## Best fit projects
-
-- Next.js or React products that need shipping, cleanup, or real product polish
-- AI features that need to move past demo stage into something reliable
-- Automation and integration work where multiple systems need to talk to each other
-- Solana-adjacent products that need strong TypeScript execution
-
-## Selected work
-
-| Project | What it shows | Stack |
+| Project | Contribution | Stack |
 | --- | --- | --- |
-| [Twenty-Solana Bridge](https://github.com/ViVaLaDaniel/twenty-solana-bridge) | **$2,500 bounty project.** Connects Solana activity to Twenty CRM with automated lead creation and scoring. | Next.js 15, Solana, GraphQL, Zod |
-| [Archestra-Solana MCP](https://github.com/ViVaLaDaniel/archestra-solana-mcp) | **$500 bounty project.** Secure MCP server for Solana audits through Archestra Gateway. | TypeScript, MCP SDK, Solana web3.js |
-| [dsgvo-scanner](https://github.com/ViVaLaDaniel/dsgvo-scanner) | Privacy-focused SaaS scanner with product, UX, and verification depth. | Next.js, Supabase, Playwright |
-| [PermitPilot](https://github.com/ViVaLaDaniel/PermitPilot) | AI permit assistant for municipal and construction workflows. | Next.js, TypeScript, Firebase, Genkit |
-| [solana-ai-agentic-showcase](https://github.com/ViVaLaDaniel/solana-ai-agentic-showcase) | Consolidated proof of work for AI agent and Solana integrations. | TypeScript, Solana, AI tooling |
-| [telegramminiApp](https://github.com/ViVaLaDaniel/telegramminiApp) | Telegram Mini App for restaurant operations and staff workflows. | React, TypeScript, Telegram SDK |
+| [DSGVO Scanner](https://daniel-zamyatin-portfolio.vercel.app/#work) | Separated the web app from browser workers, implemented scan tracking and retries, and connected captured evidence to branded reports. | Next.js, TypeScript, PostgreSQL, Supabase, Redis, BullMQ, Docker, Playwright |
+| [SMPP Router](https://daniel-zamyatin-portfolio.vercel.app/#work) | Designed an SMS gateway that separates intake from delivery, with per-provider workers and rate limits. Evaluated RabbitMQ for buffering. | SMPP, HTTP, PostgreSQL |
+| [AI Office](https://daniel-zamyatin-portfolio.vercel.app/case-ai-office.html) | Designed the flow from Gmail to CRM, including duplicate handling and a Telegram review step for incomplete enquiries. | n8n, Google Workspace, Telegram Bot API, CRM APIs |
+| [Chef OS](https://github.com/ViVaLaDaniel/chef-os-demo) | Built a mobile React interface for shift tasks, recipes and stock alerts grouped by kitchen station. | React, Vite, Tailwind CSS, Zustand, Supabase |
 
-## Core stack
+DSGVO Scanner and SMPP Router were sold to corporate buyers. Rights were transferred. The portfolio describes the architecture.
 
-- **Frontend:** React, Next.js 15, TypeScript, Tailwind CSS
-- **Backend & API:** Node.js, GraphQL, REST, Firebase, Supabase
-- **AI & Automation:** MCP, agent workflows, Genkit, LLM integrations, workflow automation
-- **Blockchain:** Solana, SPL Tokens, Helius Webhooks, Archestra Gateway
-- **Delivery:** Docker, GitHub Actions, Linux, Vercel
+## Technology and delivery
 
-## Open to
+- **Frontend:** React, Next.js App Router, TypeScript, JavaScript, Tailwind CSS
+- **Backend and data:** Node.js, Express, Python, FastAPI, REST, GraphQL, PostgreSQL, Supabase, SQLite
+- **AI and integrations:** n8n, Retell AI, OpenAI API, Gemini, Ollama, MCP, CRM APIs, webhooks
+- **Infrastructure:** Docker, Docker Compose, Linux, Nginx, DigitalOcean, Hetzner, Vercel, Netlify
+- **Delivery and testing:** Git, GitHub, GitLab, GitHub Actions, CI/CD, Playwright, Vitest, Sentry
 
-- **Freelance TypeScript / Next.js work**
-- **AI and LLM integration projects**
-- **Startup MVP builds**
-- **Internal tools and ops automation**
-- **Web3 engineering work** when Solana is part of the product
+[Full technology stack and project examples](https://daniel-zamyatin-portfolio.vercel.app/#stack)
 
-## If you want to hire me
-
-If you need someone who can take a fuzzy product idea, integrate the hard parts, and ship a working result fast, we should talk.
-
-- Best contact: [LinkedIn](https://www.linkedin.com/in/zamyatindaniel/)
-- GitHub: [@ViVaLaDaniel](https://github.com/ViVaLaDaniel)
-
-## Contact
-
-- GitHub: [@ViVaLaDaniel](https://github.com/ViVaLaDaniel)
-- LinkedIn: [Daniel Zamyatin](https://www.linkedin.com/in/zamyatindaniel/)
-- Location: Marbella, Spain
-
----
-
-I optimize for useful software, fast iteration, and products that actually get used.
+I’ve worked in restaurant operations since 2010 across Ukraine, Poland and Spain. I co-founded [Y&D](https://ydgrow-web.vercel.app/). Languages include English, Spanish, Polish, Russian and Ukrainian.
